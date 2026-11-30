@@ -10,14 +10,17 @@
     <meta name="color-scheme" content="dark" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- Opaque status bar. Since iOS 26.1 "black-translucent" puts a system blur over the top 40 points of
+         the page that cannot be switched off (Kevin saw it on 30/Nov). With an opaque bar the page starts
+         under it and iOS 26 colours the bar from the page background, so nothing is blurred. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <meta name="apple-mobile-web-app-title" content="Spendiee" />
     <meta name="format-detection" content="telephone=no" />
     <link rel="icon" href="/spend-tracker/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/spend-tracker/logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/spend-tracker/apple-touch-icon-180x180.png" />
     <title>Spendiee</title>
-    <script type="module" crossorigin src="/spend-tracker/assets/index-D6EeTUap.js"></script>
+    <script type="module" crossorigin src="/spend-tracker/assets/index-CP3_YwcL.js"></script>
     <link rel="stylesheet" crossorigin href="/spend-tracker/assets/index-D84rbe6X.css">
   <link rel="manifest" href="/spend-tracker/manifest.webmanifest"></head>
   <body>
